@@ -1,0 +1,7 @@
+Imagens dos e-mails enviados pela Laborsolo (faturamento, boleto, nota fiscal e pré-pedido).
+
+Os modelos de e-mail do LaborLIMS e da Mensageria apontam para
+https://laborsolo.com.br/assets/img/email/<arquivo>.
+
+Não renomear, mover nem apagar: os e-mails já enviados continuam buscando as imagens neste endereço.
+Para trocar uma arte, substituir o arquivo mantendo o mesmo nome.
